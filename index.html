@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#06b6d4">
+    <meta name="description" content="Shamshad V — Robotics Engineer specialising in ROS 2, embedded systems, Linux and C/C++. Building intelligent autonomous robotic systems.">
+    <meta name="keywords" content="Robotics, ROS2, Embedded Systems, Linux, C++, Python, SLAM, Autonomous Robots, Portfolio, Shamshad V">
+    <meta name="author" content="Shamshad V">
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Shamshad V — Robotics Engineer Portfolio">
+    <meta property="og:description" content="Designing intelligent robotic systems with ROS 2, embedded systems and modern robotics software.">
+    <meta property="og:image" content="profile.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Shamshad V — Robotics Engineer Portfolio">
+    <meta name="twitter:description" content="ROS 2 · Embedded Systems · Linux · C/C++">
+
+    <title>Shamshad V — Robotics Engineer</title>
+
+    <!-- SVG Favicon -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2306b6d4'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23070913'/%3E%3Ctext x='50%25' y='58%25' font-family='monospace' font-size='34' font-weight='bold' fill='url(%23g)' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Share+Tech+Mono&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Cursor Glow -->
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="page-noise" aria-hidden="true"></div>
+
+<!-- ===========================
+     HEADER
+============================ -->
+<header class="header" id="siteHeader">
+    <div class="container">
+        <a href="#home" class="logo">
+            <span class="logo-mark">S</span>
+            <span class="logo-text">Shamshad<span class="dot">.</span></span>
+        </a>
+        <nav class="navbar" id="navbar" aria-label="Primary">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#focus">Focus</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="Shamshad_V_Robotics_Resume.pdf" download class="btn header-cta">
+            <i class="fas fa-download"></i> Resume
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- ===========================
+     HERO
+============================ -->
+<section id="home" class="hero">
+    <div class="hero-bg-grid" aria-hidden="true"></div>
+    <div class="container hero-container">
+        <div class="hero-left">
+            <div class="availability-badge">
+                <span class="pulse"></span>
+                Available for internships &amp; opportunities
+            </div>
+
+            <p class="hero-tag">
+                <span class="prompt">&gt;</span> Hello, I'm
+                <span class="typed" id="typedRole"></span><span class="caret">_</span>
+            </p>
+
+            <h1 class="hero-title">
+                <span class="line">Shamshad V</span>
+                <span class="line hero-subline">Building the <em>autonomous</em> future.</span>
+            </h1>
+
+            <h2 class="hero-role">Robotics Engineer &mdash; ROS 2 · Embedded · Linux</h2>
+
+            <p class="hero-description">
+                I design and develop intelligent robotic systems using
+                <strong>ROS 2</strong>, embedded platforms, and modern robotics software &mdash;
+                turning hardware and code into machines that see, think and move.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="Shamshad_V_Robotics_Resume.pdf" download class="btn primary-btn">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+                <a href="#projects" class="btn secondary-btn">
+                    View Projects <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="hero-meta">
+                <div class="social-icons">
+                    <a href="https://github.com/shamshadv-prog" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/muhammed-shamshad-v-aba040395" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:shamshadv085@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+                <div class="hero-location">
+                    <i class="fas fa-location-dot"></i> Dubai, UAE
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="profile-card-wrapper">
+                <div class="orbit-ring ring-1" aria-hidden="true">
+                    <span class="orbit-dot"></span>
+                </div>
+                <div class="orbit-ring ring-2" aria-hidden="true">
+                    <span class="orbit-dot alt"></span>
+                </div>
+                <img src="profile.png" alt="Shamshad V" class="hero-profile-img">
+                <div class="glow-bg" aria-hidden="true"></div>
+
+                <div class="floating-chip chip-1"><i class="fas fa-robot"></i> ROS 2</div>
+                <div class="floating-chip chip-2"><i class="fab fa-linux"></i> Linux</div>
+                <div class="floating-chip chip-3"><i class="fas fa-microchip"></i> Embedded</div>
+            </div>
+        </div>
+    </div>
+
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <span></span>
+    </a>
+</section>
+
+<!-- ===========================
+     TECH MARQUEE
+============================ -->
+<section class="marquee" aria-label="Tech stack">
+    <div class="marquee-track">
+        <div class="marquee-group">
+            <span><i class="fas fa-robot"></i> ROS 2</span>
+            <span><i class="fab fa-linux"></i> Linux</span>
+            <span><i class="fab fa-ubuntu"></i> Ubuntu</span>
+            <span><i class="fas fa-code"></i> C / C++</span>
+            <span><i class="fab fa-python"></i> Python</span>
+            <span><i class="fas fa-cube"></i> Gazebo</span>
+            <span><i class="fas fa-microchip"></i> Embedded</span>
+            <span><i class="fab fa-git-alt"></i> Git</span>
+            <span><i class="fas fa-route"></i> SLAM</span>
+            <span><i class="fas fa-satellite-dish"></i> LiDAR</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+            <span><i class="fas fa-robot"></i> ROS 2</span>
+            <span><i class="fab fa-linux"></i> Linux</span>
+            <span><i class="fab fa-ubuntu"></i> Ubuntu</span>
+            <span><i class="fas fa-code"></i> C / C++</span>
+            <span><i class="fab fa-python"></i> Python</span>
+            <span><i class="fas fa-cube"></i> Gazebo</span>
+            <span><i class="fas fa-microchip"></i> Embedded</span>
+            <span><i class="fab fa-git-alt"></i> Git</span>
+            <span><i class="fas fa-route"></i> SLAM</span>
+            <span><i class="fas fa-satellite-dish"></i> LiDAR</span>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================
+     ABOUT
+============================ -->
+<section id="about" class="about">
+    <div class="container">
+        <p class="section-label">01 &mdash; About</p>
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p class="lead">
+                    I am a <strong>robotics engineer</strong> passionate about autonomous systems and the invisible software that
+                    brings machines to life.
+                </p>
+                <p>
+                    My work sits at the intersection of <strong>ROS 2, embedded firmware and Linux systems</strong> &mdash;
+                    from tuning LiDAR-based SLAM stacks in Gazebo simulations, to writing real-time C++ controllers
+                    for hardware prototypes. I care deeply about clean architecture, reliable telemetry, and
+                    systems that behave predictably in the messy real world.
+                </p>
+                <p>
+                    Right now I&rsquo;m focused on building autonomous mobile robots, sharpening my ROS 2 fundamentals
+                    and looking for opportunities where I can contribute to serious robotics engineering.
+                </p>
+                <ul class="about-highlights">
+                    <li><i class="fas fa-check"></i> ROS 2 Humble &middot; Nav2 &middot; SLAM Toolbox</li>
+                    <li><i class="fas fa-check"></i> Embedded C/C++ on ESP32 &middot; Arduino &middot; FreeRTOS</li>
+                    <li><i class="fas fa-check"></i> Linux, Git, CI &amp; developer workflow discipline</li>
+                </ul>
+            </div>
+            <aside class="about-card">
+                <div class="about-card-row">
+                    <span class="k">Role</span>
+                    <span class="v">Robotics Engineer</span>
+                </div>
+                <div class="about-card-row">
+                    <span class="k">Focus</span>
+                    <span class="v">ROS 2 · Embedded</span>
+                </div>
+                <div class="about-card-row">
+                    <span class="k">Base</span>
+                    <span class="v">Dubai, UAE</span>
+                </div>
+                <div class="about-card-row">
+                    <span class="k">Status</span>
+                    <span class="v status-open"><span class="pulse-dot"></span> Open to opportunities</span>
+                </div>
+                <a href="#contact" class="btn primary-btn about-cta">
+                    <i class="fas fa-paper-plane"></i> Get in touch
+                </a>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================
+     ENGINEERING FOCUS
+============================ -->
+<section id="focus" class="focus">
+    <div class="container">
+        <p class="section-label">02 &mdash; What I do</p>
+        <h2 class="section-title">Engineering Focus</h2>
+        <div class="focus-grid">
+            <div class="focus-card">
+                <div class="focus-icon"><i class="fas fa-robot"></i></div>
+                <h3>ROS 2 Development</h3>
+                <p>Building scalable robotic applications with ROS 2 nodes, topics, services, actions, launch files, TF2, RViz and Gazebo simulation.</p>
+                <div class="focus-tags">
+                    <span>Nav2</span><span>TF2</span><span>RViz</span><span>Gazebo</span>
+                </div>
+            </div>
+            <div class="focus-card">
+                <div class="focus-icon"><i class="fas fa-microchip"></i></div>
+                <h3>Embedded Systems</h3>
+                <p>Developing embedded applications using C/C++, microcontrollers, sensors, actuators and hardware integration for real-time control.</p>
+                <div class="focus-tags">
+                    <span>ESP32</span><span>Arduino</span><span>FreeRTOS</span><span>PID</span>
+                </div>
+            </div>
+            <div class="focus-card">
+                <div class="focus-icon"><i class="fas fa-route"></i></div>
+                <h3>Autonomous Robotics</h3>
+                <p>Exploring autonomous mobile robots, LiDAR navigation, SLAM mapping, sensor fusion and robot perception algorithms.</p>
+                <div class="focus-tags">
+                    <span>SLAM</span><span>LiDAR</span><span>EKF</span><span>Perception</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================
+     INTERACTIVE ROS 2 NODE GRAPH
+============================ -->
+<section id="node-graph-section" class="node-graph-section">
+    <div class="container">
+        <p class="section-label">03 &mdash; Live demo</p>
+        <h2 class="section-title">Live ROS 2 Node Graph</h2>
+        <p class="section-subtitle">An interactive visualiser of a simulated ROS 2 ecosystem. Hover any node to inspect it &mdash; drag to reposition &mdash; watch message packets flow across topics in real time.</p>
+        <div class="graph-container">
+            <canvas id="rosNodeGraphCanvas"></canvas>
+            <div class="graph-legend">
+                <div class="legend-item"><span class="legend-color node-color"></span>Node</div>
+                <div class="legend-item"><span class="legend-color topic-color"></span>Simulation</div>
+                <div class="legend-item"><span class="legend-color packet-color"></span>Message Packet</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================
+     SKILLS
+============================ -->
+
+<section id="skills" class="skills">
+    <div class="container">
+        <h2>Technical Skills</h2>
+        <div class="skills-tabs">
+            <button class="skill-tab active" data-category="all">All</button>
+            <button class="skill-tab" data-category="languages">Languages</button>
+            <button class="skill-tab" data-category="robotics">Robotics & Simulation</button>
+            <button class="skill-tab" data-category="tools">Embedded & Tools</button>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card" data-category="robotics"><i class="fas fa-robot"></i><span class="skill-name">ROS 2</span><span class="skill-level lvl-advanced">Advanced</span></div>
+            <div class="skill-card" data-category="languages"><i class="fas fa-code"></i><span class="skill-name">C</span><span class="skill-level lvl-intermediate">Intermediate</span></div>
+            <div class="skill-card" data-category="languages"><i class="fas fa-code"></i><span class="skill-name">C++</span><span class="skill-level lvl-advanced">Advanced</span></div>
+            <div class="skill-card" data-category="languages"><i class="fab fa-python"></i><span class="skill-name">Python</span><span class="skill-level lvl-intermediate">Intermediate</span></div>
+            <div class="skill-card" data-category="tools"><i class="fab fa-linux"></i><span class="skill-name">Linux</span><span class="skill-level lvl-advanced">Advanced</span></div>
+            <div class="skill-card" data-category="tools"><i class="fab fa-ubuntu"></i><span class="skill-name">Ubuntu</span><span class="skill-level lvl-advanced">Advanced</span></div>
+            <div class="skill-card" data-category="tools"><i class="fab fa-git-alt"></i><span class="skill-name">Git</span><span class="skill-level lvl-intermediate">Intermediate</span></div>
+            <div class="skill-card" data-category="languages"><i class="fab fa-html5"></i><span class="skill-name">HTML5</span><span class="skill-level lvl-intermediate">Intermediate</span></div>
+            <div class="skill-card" data-category="languages"><i class="fab fa-css3-alt"></i><span class="skill-name">CSS3</span><span class="skill-level lvl-intermediate">Intermediate</span></div>
+            <div class="skill-card" data-category="languages"><i class="fab fa-js"></i><span class="skill-name">JavaScript</span><span class="skill-level lvl-beginner">Beginner</span></div>
+            <div class="skill-card" data-category="robotics"><i class="fas fa-microchip"></i><span class="skill-name">Embedded Systems</span><span class="skill-level lvl-intermediate">Intermediate</span></div>
+            <div class="skill-card" data-category="robotics"><i class="fas fa-cube"></i><span class="skill-name">Gazebo</span><span class="skill-level lvl-intermediate">Intermediate</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================
+     STATS
+============================ -->
+<section class="stats">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-box">
+                <i class="fas fa-diagram-project stat-icon"></i>
+                <h3 class="counter" data-target="5" data-suffix="+">0</h3>
+                <p>Robotics Projects</p>
+            </div>
+            <div class="stat-box">
+                <i class="fas fa-robot stat-icon"></i>
+                <h3>ROS 2</h3>
+                <p>Primary Framework</p>
+            </div>
+            <div class="stat-box">
+                <i class="fab fa-linux stat-icon"></i>
+                <h3>Linux</h3>
+                <p>Development Platform</p>
+            </div>
+            <div class="stat-box">
+                <i class="fas fa-fire stat-icon"></i>
+                <h3 class="counter" data-target="100" data-suffix="%">0</h3>
+                <p>Learning Mindset</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================
+     PROJECTS
+============================ -->
+<section id="projects" class="projects">
+    <div class="container">
+        <p class="section-label">05 &mdash; Selected work</p>
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all">All Systems</button>
+            <button class="filter-btn" data-filter="ros2">ROS 2 &amp; Sim</button>
+            <button class="filter-btn" data-filter="embedded">Embedded Systems</button>
+        </div>
+        <div class="project-grid">
+            <div class="project-card" data-category="ros2">
+                <div class="project-img-wrapper">
+                    <span class="project-badge">ROS 2</span>
+                    <img src="project1.png" alt="ROS 2 Autonomous Mobile Robot">
+                    <div class="project-overlay">
+                        <button class="btn secondary-btn view-details-btn" data-project="project1">
+                            <i class="fas fa-diagram-project"></i> Explore Architecture
+                        </button>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>ROS 2 Autonomous Mobile Robot</h3>
+                    <p>Complete autonomous mobile robot simulation using ROS 2 navigation, Gazebo, RViz and Linux.</p>
+                    <div class="tech">
+                        <span>ROS 2</span><span>Gazebo</span><span>LiDAR</span><span>SLAM</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/shamshadv-prog" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <button class="project-link view-details-btn" data-project="project1"><i class="fas fa-circle-info"></i> Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="embedded">
+                <div class="project-img-wrapper">
+                    <span class="project-badge badge-alt">Embedded</span>
+                    <img src="project2.png" alt="Warehouse Delivery Robot">
+                    <div class="project-overlay">
+                        <button class="btn secondary-btn view-details-btn" data-project="project2">
+                            <i class="fas fa-diagram-project"></i> Explore Architecture
+                        </button>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Warehouse Delivery Robot</h3>
+                    <p>Embedded robot with real-time obstacle avoidance, sensor telemetry, closed-loop PID motor control.</p>
+                    <div class="tech">
+                        <span>Arduino</span><span>C/C++</span><span>Sensors</span><span>Embedded</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/shamshadv-prog" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <button class="project-link view-details-btn" data-project="project2"><i class="fas fa-circle-info"></i> Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="ros2">
+                <div class="project-img-wrapper">
+                    <span class="project-badge">ROS 2</span>
+                    <img src="project3.png" alt="Food Delivery Robot">
+                    <div class="project-overlay">
+                        <button class="btn secondary-btn view-details-btn" data-project="project3">
+                            <i class="fas fa-diagram-project"></i> Explore Architecture
+                        </button>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Food Delivery Robot</h3>
+                    <p>Custom ROS 2 pub-sub nodes, GPS+IMU sensor fusion via EKF, and live telemetry over WebSockets.</p>
+                    <div class="tech">
+                        <span>ROS 2</span><span>Python</span><span>C++</span><span>WebSockets</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/shamshadv-prog" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <button class="project-link view-details-btn" data-project="project3"><i class="fas fa-circle-info"></i> Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================
+     LEARNING JOURNEY
+============================ -->
+<section id="journey" class="journey">
+    <div class="container">
+        <p class="section-label">06 &mdash; Timeline</p>
+        <h2 class="section-title">Learning Journey</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <span class="timeline-year">2025</span>
+                <div class="timeline-content">
+                    <h3><i class="fas fa-code"></i> Programming Foundation</h3>
+                    <p>Started learning C, C++, Linux and software development fundamentals. Built the muscle memory for real engineering discipline.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-year">2026</span>
+                <div class="timeline-content">
+                    <h3><i class="fas fa-robot"></i> Robotics &amp; ROS 2</h3>
+                    <p>Built multiple robotics projects using ROS 2, Gazebo, RViz, custom interfaces and full robot simulations &mdash; from URDF to Nav2.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-year">Next</span>
+                <div class="timeline-content">
+                    <h3><i class="fas fa-rocket"></i> Industrial Robotics</h3>
+                    <p>Build autonomous robotic systems for real-world industrial and service robotics applications. Contribute to production-grade ROS stacks.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================
+     CONTACT
+============================ -->
+<section id="contact" class="contact">
+    <div class="container">
+        <p class="section-label">07 &mdash; Contact</p>
+        <h2 class="section-title">Let&rsquo;s Connect</h2>
+        <p class="section-subtitle contact-sub">Robotics collaborations, embedded projects, internships or a good engineering conversation &mdash; I&rsquo;m listening.</p>
+        <div class="contact-layout">
+            <div class="contact-info">
+                <a href="mailto:shamshadv085@gmail.com" class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <p>shamshadv085@gmail.com</p>
+                    </div>
+                    <i class="fas fa-arrow-right go"></i>
+                </a>
+                <a href="tel:+919048660133" class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h3>Phone</h3>
+                        <p>+91 90486 60133</p>
+                    </div>
+                    <i class="fas fa-arrow-right go"></i>
+                </a>
+                <div class="contact-card">
+                    <i class="fas fa-location-dot"></i>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Dubai, UAE</p>
+                    </div>
+                </div>
+                <div class="contact-socials">
+                    <a href="https://github.com/shamshadv-prog" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/muhammed-shamshad-v-aba040395" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:shamshadv085@gmail.com" class="social-btn" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="contactName" name="name" required placeholder=" " autocomplete="name">
+                            <label for="contactName">Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contactEmail" name="email" required placeholder=" " autocomplete="email">
+                            <label for="contactEmail">Email</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="contactSubject" name="subject" required placeholder=" ">
+                        <label for="contactSubject">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="contactMessage" name="message" required placeholder=" " rows="5"></textarea>
+                        <label for="contactMessage">Message</label>
+                    </div>
+                    <button type="submit" class="btn primary-btn submit-btn">
+                        <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================
+     FOOTER
+============================ -->
+<footer>
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <h2>Shamshad<span class="dot">.</span></h2>
+            <p>Robotics Engineer designing intelligent robotic systems through software &amp; hardware innovation.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Navigate</h4>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#focus">Focus</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Connect</h4>
+            <div class="footer-social">
+                <a href="https://github.com/shamshadv-prog" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/muhammed-shamshad-v-aba040395" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:shamshadv085@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="footer-tag">Dubai, UAE &middot; UTC+4</p>
+        </div>
+    </div>
+    <div class="container footer-bottom">
+        <p>&copy; 2026 Shamshad V &middot; All rights reserved.</p>
+        <p class="built-with">Built with <i class="fas fa-heart"></i> &amp; a lot of <code>ros2 launch</code></p>
+    </div>
+</footer>
+
+<button id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- Project Detail Modal -->
+<div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content">
+        <button class="close-modal" id="closeModal" aria-label="Close modal">&times;</button>
+        <div class="modal-body-content" id="modalBodyContent"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
