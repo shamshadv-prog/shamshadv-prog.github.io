@@ -859,6 +859,20 @@ section + section { border-top: 1px solid var(--border); }
 /* ==========================================
    SKILLS
 ========================================== */
+.skills-categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 22px;
+    text-align: left;
+}
+.skill-category-card { padding: 28px 24px; }
+.skill-category-card .focus-icon { width: 52px; height: 52px; font-size: 1.5rem; margin-bottom: 16px; }
+.skill-category-card h3 { margin-bottom: 16px; }
+.skill-category-card .focus-tags { gap: 8px; }
+.skill-category-card .focus-tags span { font-size: 0.78rem; padding: 6px 12px; }
+@media (max-width: 640px) {
+    .skills-categories { grid-template-columns: 1fr; }
+}
 .skills-tabs {
     display: flex;
     justify-content: center;
