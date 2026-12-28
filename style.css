@@ -567,7 +567,7 @@ section + section { border-top: 1px solid var(--border); }
 }
 .floating-chip i { color: var(--primary); }
 .chip-1 { top: 8%; left: -10%; animation-delay: 0s; }
-.chip-2 { top: 45%; right: -14%; animation-delay: 2s; }
+.chip-2 { bottom: 6%; right: -12%; animation-delay: 2s; }
 .chip-3 { bottom: 6%; left: -4%; animation-delay: 4s; }
 @keyframes float {
     0%, 100% { transform: translateY(0); }
