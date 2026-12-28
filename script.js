@@ -182,52 +182,36 @@
     /* ---------- Project modal ---------- */
     const projectDetails = {
         project1: {
-            title: 'ROS 2 Autonomous Mobile Robot',
-            image: 'project1.png',
-            tech: ['ROS 2 (Humble)', 'Gazebo Sim', 'LiDAR Sensor', 'SLAM Toolbox', 'Nav2 Stack', 'C++', 'Linux'],
-            overview: 'A Software-in-the-Loop (SIL) simulation stack for a differential drive mobile robot. Configured from scratch using custom URDF descriptions, the robot uses laserscan processing nodes to register mapping scans, localise itself inside pre-built occupancy grids and compute smooth paths that dynamically avoid obstacles.',
-            challenges: [
-                'Severe noise spikes in raw simulated LiDAR data affecting localisation confidence.',
-                'Path planning blockages and stuttering near narrow doorways.',
-                'Frame sync latency causing coordinate drift across rapid transform loops.'
-            ],
-            solutions: [
-                'Wrote a custom C++ scan filter node applying statistical filtering to reject outliers.',
-                'Tuned the Dynamic Window (DWB) planner parameters and optimised safety inflation radii.',
-                'Standardised URDF frame configurations and increased joint publishing rate to 50 Hz.'
-            ]
+            title: "Autonomous Mobile Robot (TortoiseBot)",
+            image: "project1.png",
+            tech: ["ROS 2", "Nav2", "Gazebo", "Python"],
+            overview: "Autonomous mobile robot deployed in both Gazebo simulation and on real hardware, with SLAM mapping, localization and path planning using ROS 2 and Nav2.",
+            challenges: ["SLAM mapping and localization", "Autonomous path planning with Nav2", "Tested in simulation and on real hardware"],
+            solutions: ["Integrated Raspberry Pi, Arduino, LiDAR, IMU and motor controllers", "Debugged ROS 2 nodes and hardware interfaces", "Configured the robot software pipeline in Python and ROS 2"]
         },
         project2: {
-            title: 'Warehouse Delivery Robot',
-            image: 'project2.png',
-            tech: ['Arduino MCU', 'ESP32 Board', 'C/C++ SDK', 'Ultrasonic Modules', 'FreeRTOS', 'PID Speed Tuning'],
-            overview: 'A physical AMR prototype using an ESP32 dual-core processor to handle sensory inputs and motor operations asynchronously. Running FreeRTOS, the firmware guarantees instant response latency for wheel encoder pulses, real-time closed-loop PID velocity control and sensor telemetry uploads over WiFi.',
-            challenges: [
-                'Blocking ultrasonic read functions causing lag in motor command loops.',
-                'Uneven wheel speeds and drift when navigating flat terrains under load.',
-                'Logic controller resets triggered by motor current spikes.'
-            ],
-            solutions: [
-                'Built a non-blocking ultrasonic task using ESP32 hardware timer interrupts.',
-                'Implemented a closed-loop PID controller reading encoder ticks every 20 ms.',
-                'Isolated logic power busses using optocouplers and dedicated capacitors.'
-            ]
+            title: "Real-Time Safety & Watchdog Subsystem",
+            image: "project4.svg",
+            tech: ["ROS 2", "C++", "Watchdog", "E-Stop"],
+            overview: "Real-time safety subsystem for ROS 2 robots, monitoring component health and thermal data and triggering an emergency stop on faults.",
+            challenges: ["Heartbeat watchdog monitoring", "Emergency stop on fault detection", "Validated through fault injection"],
+            solutions: ["Built hardware simulator and supervisor packages", "Created a custom message for component health and thermal data", "Implemented the watchdog logic in C++"]
         },
         project3: {
-            title: 'Food Delivery Robot',
-            image: 'project3.png',
-            tech: ['ROS 2', 'Python', 'WebSockets', 'FastAPI', 'GPS Navigation', 'Extended Kalman Filter'],
-            overview: 'A ROS 2 outdoor delivery rover configured with an Extended Kalman Filter (EKF) fusing global GPS updates and local IMU measurements. An integrated FastAPI WebSocket bridge routes live telemetry to a web-based map monitoring dashboard.',
-            challenges: [
-                'Inaccurate localisation caused by GPS signal reflections in urban environments.',
-                'Unstable telemetry delivery under high network latency.',
-                'Complex state management for path overrides during safety emergency triggers.'
-            ],
-            solutions: [
-                'Fused wheel odometry, IMU sensors and GPS through a robust EKF node.',
-                'Implemented compact binary WebSocket packet formats to minimise transmission overhead.',
-                'Architected a hierarchical state machine using ROS 2 lifecycle nodes for fail-safe behaviour.'
-            ]
+            title: "Warehouse Delivery Robot",
+            image: "project2.png",
+            tech: ["Arduino Mega", "ESP32", "Embedded C", "Sensors"],
+            overview: "Warehouse delivery vehicle prototyped in a 3-member team, using ultrasonic and IR sensors for obstacle avoidance.",
+            challenges: ["Ultrasonic and IR obstacle avoidance", "PWM-based differential steering", "Built and tested as a team prototype"],
+            solutions: ["Programmed sensor data processing in Embedded C", "Implemented PWM-based differential steering", "Co-authored the technical documentation"]
+        },
+        project4: {
+            title: "Food Delivery Robot Simulation",
+            image: "project3.png",
+            tech: ["ROS 2", "C++", "Python", "Services & Actions"],
+            overview: "Food delivery robot simulation built with modular ROS 2 nodes in C++ and Python.",
+            challenges: ["Modular ROS 2 node architecture", "Navigation requests handled asynchronously", "ROS 2 services and actions"],
+            solutions: ["Developed modular nodes using ROS 2 services", "Used ROS 2 actions for navigation requests", "Built the simulation in C++ and Python"]
         }
     };
 
@@ -245,11 +229,11 @@
             <p class="modal-description">${d.overview}</p>
             <div class="modal-details-grid">
                 <div class="modal-detail-col">
-                    <h4><i class="fas fa-triangle-exclamation"></i> Challenges Faced</h4>
+                    <h4><i class="fas fa-triangle-exclamation"></i> Project Highlights</h4>
                     <ul>${d.challenges.map(c => `<li>${c}</li>`).join('')}</ul>
                 </div>
                 <div class="modal-detail-col">
-                    <h4><i class="fas fa-wrench"></i> Solutions Applied</h4>
+                    <h4><i class="fas fa-wrench"></i> Technical Work</h4>
                     <ul>${d.solutions.map(s => `<li>${s}</li>`).join('')}</ul>
                 </div>
             </div>

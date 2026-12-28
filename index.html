@@ -334,7 +334,7 @@
         <div class="stats-grid">
             <div class="stat-box">
                 <i class="fas fa-diagram-project stat-icon"></i>
-                <h3 class="counter" data-target="5" data-suffix="+">0</h3>
+                <h3 class="counter" data-target="4" data-suffix="">0</h3>
                 <p>Robotics Projects</p>
             </div>
             <div class="stat-box">
@@ -372,7 +372,7 @@
             <div class="project-card" data-category="ros2">
                 <div class="project-img-wrapper">
                     <span class="project-badge">ROS 2</span>
-                    <img src="project1.png" alt="ROS 2 Autonomous Mobile Robot">
+                    <img src="project1.png" alt="Autonomous Mobile Robot (TortoiseBot)">
                     <div class="project-overlay">
                         <button class="btn secondary-btn view-details-btn" data-project="project1">
                             <i class="fas fa-diagram-project"></i> Explore Architecture
@@ -380,14 +380,33 @@
                     </div>
                 </div>
                 <div class="project-content">
-                    <h3>ROS 2 Autonomous Mobile Robot</h3>
-                    <p>Complete autonomous mobile robot simulation using ROS 2 navigation, Gazebo, RViz and Linux.</p>
-                    <div class="tech">
-                        <span>ROS 2</span><span>Gazebo</span><span>LiDAR</span><span>SLAM</span>
-                    </div>
+                    <h3>Autonomous Mobile Robot (TortoiseBot)</h3>
+                    <p>Deployed an autonomous robot in simulation and on real hardware with SLAM mapping, localization and path planning.</p>
+                    <div class="tech"><span>ROS 2</span><span>Nav2</span><span>Gazebo</span><span>Python</span></div>
                     <div class="project-links">
                         <a href="https://github.com/shamshadv-prog" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Code</a>
                         <button class="project-link view-details-btn" data-project="project1"><i class="fas fa-circle-info"></i> Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="ros2">
+                <div class="project-img-wrapper">
+                    <span class="project-badge">ROS 2</span>
+                    <img src="project4.svg" alt="Real-Time Safety &amp; Watchdog Subsystem">
+                    <div class="project-overlay">
+                        <button class="btn secondary-btn view-details-btn" data-project="project2">
+                            <i class="fas fa-diagram-project"></i> Explore Architecture
+                        </button>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>Real-Time Safety &amp; Watchdog Subsystem</h3>
+                    <p>Heartbeat watchdog system that triggers an emergency stop when component faults are detected.</p>
+                    <div class="tech"><span>ROS 2</span><span>C++</span><span>Watchdog</span><span>E-Stop</span></div>
+                    <div class="project-links">
+                        <a href="https://github.com/shamshadv-prog" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Code</a>
+                        <button class="project-link view-details-btn" data-project="project2"><i class="fas fa-circle-info"></i> Details</button>
                     </div>
                 </div>
             </div>
@@ -397,20 +416,18 @@
                     <span class="project-badge badge-alt">Embedded</span>
                     <img src="project2.png" alt="Warehouse Delivery Robot">
                     <div class="project-overlay">
-                        <button class="btn secondary-btn view-details-btn" data-project="project2">
+                        <button class="btn secondary-btn view-details-btn" data-project="project3">
                             <i class="fas fa-diagram-project"></i> Explore Architecture
                         </button>
                     </div>
                 </div>
                 <div class="project-content">
                     <h3>Warehouse Delivery Robot</h3>
-                    <p>Embedded robot with real-time obstacle avoidance, sensor telemetry, closed-loop PID motor control.</p>
-                    <div class="tech">
-                        <span>Arduino</span><span>C/C++</span><span>Sensors</span><span>Embedded</span>
-                    </div>
+                    <p>Delivery vehicle prototype with ultrasonic and IR obstacle avoidance, built in a 3-member team.</p>
+                    <div class="tech"><span>Arduino Mega</span><span>ESP32</span><span>Embedded C</span><span>Sensors</span></div>
                     <div class="project-links">
                         <a href="https://github.com/shamshadv-prog" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Code</a>
-                        <button class="project-link view-details-btn" data-project="project2"><i class="fas fa-circle-info"></i> Details</button>
+                        <button class="project-link view-details-btn" data-project="project3"><i class="fas fa-circle-info"></i> Details</button>
                     </div>
                 </div>
             </div>
@@ -418,22 +435,20 @@
             <div class="project-card" data-category="ros2">
                 <div class="project-img-wrapper">
                     <span class="project-badge">ROS 2</span>
-                    <img src="project3.png" alt="Food Delivery Robot">
+                    <img src="project3.png" alt="Food Delivery Robot Simulation">
                     <div class="project-overlay">
-                        <button class="btn secondary-btn view-details-btn" data-project="project3">
+                        <button class="btn secondary-btn view-details-btn" data-project="project4">
                             <i class="fas fa-diagram-project"></i> Explore Architecture
                         </button>
                     </div>
                 </div>
                 <div class="project-content">
-                    <h3>Food Delivery Robot</h3>
-                    <p>Custom ROS 2 pub-sub nodes, GPS+IMU sensor fusion via EKF, and live telemetry over WebSockets.</p>
-                    <div class="tech">
-                        <span>ROS 2</span><span>Python</span><span>C++</span><span>WebSockets</span>
-                    </div>
+                    <h3>Food Delivery Robot Simulation</h3>
+                    <p>Modular ROS 2 simulation handling navigation requests asynchronously with services and actions.</p>
+                    <div class="tech"><span>ROS 2</span><span>C++</span><span>Python</span><span>Services &amp; Actions</span></div>
                     <div class="project-links">
                         <a href="https://github.com/shamshadv-prog" target="_blank" rel="noopener" class="project-link"><i class="fab fa-github"></i> Code</a>
-                        <button class="project-link view-details-btn" data-project="project3"><i class="fas fa-circle-info"></i> Details</button>
+                        <button class="project-link view-details-btn" data-project="project4"><i class="fas fa-circle-info"></i> Details</button>
                     </div>
                 </div>
             </div>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070913"/><stop offset="0.55" stop-color="#0b1b2e"/><stop offset="1" stop-color="#1b1035"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#06b6d4" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#grid)"/>
+  <circle cx="600" cy="360" r="250" fill="none" stroke="#06b6d4" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="10 14"/>
+  <circle cx="600" cy="360" r="205" fill="#06b6d4" fill-opacity="0.05" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="2"/>
+  <g filter="url(#glow)">
+    <path d="M600 155 L760 220 V390 C760 505 690 575 600 615 C510 575 440 505 440 390 V220 Z" fill="#0a1626" fill-opacity="0.92" stroke="url(#accent)" stroke-width="10" stroke-linejoin="round"/>
+    <polyline points="480,390 555,390 585,320 625,455 655,390 725,390" fill="none" stroke="#22d3ee" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#22d3ee">
+    <circle cx="350" cy="360" r="10"/><circle cx="850" cy="360" r="10"/>
+    <circle cx="600" cy="110" r="9"/><circle cx="600" cy="615" r="9" fill="#8b5cf6"/>
+  </g>
+  <g stroke="#06b6d4" stroke-opacity="0.55" stroke-width="3">
+    <line x1="350" y1="360" x2="440" y2="360"/><line x1="760" y1="360" x2="850" y2="360"/>
+    <line x1="600" y1="110" x2="600" y2="155"/>
+  </g>
+  <text x="600" y="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" letter-spacing="6" fill="#f8fafc">SAFETY WATCHDOG</text>
+  <text x="600" y="748" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" letter-spacing="4" fill="#67e8f9">ROS 2 &#183; C++ &#183; E-STOP</text>
+</svg>
