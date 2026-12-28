@@ -291,24 +291,23 @@
     const ctx = canvas.getContext('2d');
 
     const baseNodes = [
-        { id: '/joy_node',            x: 100, y: 100, r: 26, color: '#06b6d4', type: 'node', details: 'Type: Python Node\nTopic Out: /joy\nRate: 20 Hz' },
-        { id: '/teleop_joy',          x: 100, y: 230, r: 26, color: '#06b6d4', type: 'node', details: 'Type: C++ Node\nTopic In: /joy\nTopic Out: /cmd_vel' },
-        { id: '/cmd_vel_mux',         x: 290, y: 230, r: 30, color: '#06b6d4', type: 'node', details: 'Type: C++ Node\nTopic In: /cmd_vel\nTopic Out: /cmd_vel_out' },
-        { id: '/diff_drive_controller', x: 500, y: 230, r: 34, color: '#06b6d4', type: 'node', details: 'Type: Hardware Controller\nTopic In: /cmd_vel_out\nTopic Out: /odom' },
-        { id: '/gazebo_sim',          x: 700, y: 140, r: 38, color: '#8b5cf6', type: 'sim',  details: 'Type: Gazebo Physics Sim\nTopic In: /joint_commands\nTopic Out: /scan, /odom' },
-        { id: '/slam_toolbox',        x: 500, y: 350, r: 32, color: '#06b6d4', type: 'node', details: 'Type: SLAM Mapping Node\nTopic In: /scan, /odom\nTopic Out: /map' },
-        { id: '/rviz2',               x: 700, y: 350, r: 30, color: '#8b5cf6', type: 'sim',  details: 'Type: RViz2 Visualisation\nTopic In: /map, /tf' }
+        { id: '/lidar',        x: 110, y: 95,  r: 30, color: '#06b6d4', type: 'node', details: 'Type: 2D LiDAR Sensor\nTopic Out: /scan' },
+        { id: '/imu',          x: 110, y: 355, r: 30, color: '#06b6d4', type: 'node', details: 'Type: IMU Sensor\nTopic Out: /imu/data' },
+        { id: '/cartographer', x: 320, y: 225, r: 38, color: '#06b6d4', type: 'node', details: 'Type: Cartographer SLAM\nTopic In: /scan, /imu/data\nTopic Out: /map' },
+        { id: '/nav2',         x: 520, y: 225, r: 34, color: '#06b6d4', type: 'node', details: 'Type: Nav2 Navigation\nTopic In: /map, /odom\nTopic Out: /cmd_vel' },
+        { id: '/motors',       x: 710, y: 225, r: 32, color: '#06b6d4', type: 'node', details: 'Type: Motor Controllers\nTopic In: /cmd_vel\nTopic Out: /joint_commands' },
+        { id: '/gazebo',       x: 520, y: 90,  r: 36, color: '#8b5cf6', type: 'sim',  details: 'Type: Gazebo Simulation\nTopic In: /joint_commands\nTopic Out: /scan, /odom' },
+        { id: '/rviz2',        x: 710, y: 360, r: 32, color: '#8b5cf6', type: 'sim',  details: 'Type: RViz Visualisation\nTopic In: /map, /scan' }
     ];
     const nodes = baseNodes.map(n => ({ ...n, homeX: n.x, homeY: n.y }));
     const links = [
-        { from: '/joy_node', to: '/teleop_joy', topic: '/joy' },
-        { from: '/teleop_joy', to: '/cmd_vel_mux', topic: '/cmd_vel' },
-        { from: '/cmd_vel_mux', to: '/diff_drive_controller', topic: '/cmd_vel_out' },
-        { from: '/diff_drive_controller', to: '/gazebo_sim', topic: '/joint_commands' },
-        { from: '/gazebo_sim', to: '/diff_drive_controller', topic: '/odom' },
-        { from: '/gazebo_sim', to: '/slam_toolbox', topic: '/scan' },
-        { from: '/slam_toolbox', to: '/rviz2', topic: '/map' },
-        { from: '/gazebo_sim', to: '/rviz2', topic: '/tf' }
+        { from: '/lidar', to: '/cartographer', topic: '/scan' },
+        { from: '/imu', to: '/cartographer', topic: '/imu/data' },
+        { from: '/cartographer', to: '/nav2', topic: '/map' },
+        { from: '/nav2', to: '/motors', topic: '/cmd_vel' },
+        { from: '/motors', to: '/gazebo', topic: '/joint_commands' },
+        { from: '/gazebo', to: '/nav2', topic: '/odom' },
+        { from: '/cartographer', to: '/rviz2', topic: '/map' }
     ];
     const packets = [];
 
